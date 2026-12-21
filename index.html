@@ -26,6 +26,10 @@
             appearance: none; -webkit-appearance: none; padding-right: 28px; color: #0d3d44;
         }
         .control-bar input[type="radio"] { transform: scale(1.15); margin-right: 4px; accent-color: #2bb3a0; }
+        .period-tip {
+            background: #eef7f6; border: 1px solid #cfe7e4; color: #17606a;
+            border-radius: 10px; padding: 10px 16px; font-size: 13px; line-height: 1.7; margin: -10px 0 18px;
+        }
         .status-bar { display: none; border-radius: 8px; padding: 12px 16px; font-size: 14px; margin-bottom: 18px; line-height: 1.7; }
         .status-ok { background: #d4edda; color: #155724; }
         .status-err { background: #f8d7da; color: #721c24; }
@@ -93,6 +97,10 @@
 
             <div class="control-bar">
                 <div class="ctl-group">
+                    <label>📅 信息价期号：</label>
+                    <select id="periodSelect"></select>
+                </div>
+                <div class="ctl-group">
                     <label>🧱 默认强度等级：</label>
                     <select id="gradeSelect"></select>
                 </div>
@@ -102,6 +110,9 @@
                     <label style="font-weight:400"><input type="radio" name="software" value="jianjing">建经科技</label>
                 </div>
             </div>
+
+            <div class="period-tip" id="periodTip">当前按平台市场价（含税）计价；切换到「2026年第11期（11月）」后，圆钢、螺纹钢按本期信息价计取，其余主材沿用市场价。</div>
+
 
             <div class="upload-area" id="uploadArea">
                 <div class="upload-icon">📁</div>
@@ -154,9 +165,17 @@
         </div>
     </div>
 
+<<<<<<< HEAD
     <script src="js/xlsx.full.min.js?v=20261218a"></script>
     <script src="data/price-market.js?v=20261218a"></script>
     <script src="js/app.js?v=20261218a"></script>
+=======
+    <script src="js/xlsx.full.min.js"></script>
+    <script src="data/price-market.js"></script>
+    <script src="data/periods-2026.js"></script>
+    <script src="data/periods-merge.js"></script>
+    <script src="js/app.js?v=20261129b"></script>
+>>>>>>> 6f442a0 (信息价：新增期号机制，接入2026年第11期（圆钢、螺纹钢）)
 <!-- SITE-FOOT:BEGIN -->
     <footer class="site-foot">
         <p class="sf-line">© 2026 李冠亚　保留所有权利<span class="sf-sep">|</span>本平台代码、清单定额规则与价格数据均为原创成果，未经书面许可不得复制、镜像、二次分发或用于商业培训</p>
